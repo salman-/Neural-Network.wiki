@@ -25,11 +25,20 @@ Before we train our model using the dataset, we must:
 2. Scale all the numerical features so that, all of the have the same effect on the predictions.
 
 We can meet both of the above goals using the following method on the `Dataset` class:
-```def get_column_transformer(self):
+```    
+   def process_data(x):
+        column_transformer = self.get_column_transformer()
+        column_transformer.fit(X=x)
+        return column_transformer.transform(x)
+
+    def get_column_transformer():
         return make_column_transformer(
-            (MinMaxScaler(), ["age", "bmi", "children"]),                                   # Scale all numerical features, except target
-            (OneHotEncoder(handle_unknown="ignore"), ["sex", "smoker", "region"]))          # Encode the categorical features by Onehot  
+            (MinMaxScaler(), ["age", "bmi", "children"]),                                    # Scale numerical features, except the target
+            (OneHotEncoder(handle_unknown="ignore"), ["sex", "smoker", "region"])            # Encode the categorical features using Onehot  
+        )
 ```
+
+_**Note**_: that after applying the _**onehot**_ method, the number of fields are increased to _**11**_.
 
 ### Split data into train and test category
 
@@ -48,5 +57,19 @@ train_x, test_x, train_y, test_y = get_train_test_datasets(all_features_except_t
 
 
 ## Neural-Network architect
+
+The architect of the neural-network obtained based on try and failure to get the best result as below:
+
+```
+insurance_model = tf.keras.Sequential()
+insurance_model.add(Input(shape=(11,)))
+insurance_model.add(Dense(100, activation="relu"))
+insurance_model.add(Dense(50, activation="relu"))
+insurance_model.add(Dense(25, activation="relu"))
+insurance_model.add(Dense(12, activation="relu"))
+insurance_model.add(Dense(6, activation="relu"))
+insurance_model.add(Dense(3, activation="relu"))
+insurance_model.add(Dense(1, activation=None))
+```
 
 ## Visualization of result
