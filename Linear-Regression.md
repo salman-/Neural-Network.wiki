@@ -1,5 +1,6 @@
-# Linear-Regression!
+## Project goal
 
+We would like to have neural network which for every given `x` can predict a `y` in linear expression. 
 
 ## Dataset explanation
 
