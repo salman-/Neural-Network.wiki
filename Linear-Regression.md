@@ -15,7 +15,7 @@ Here is the visualization of of our netowrk:
 
 ## Output and the visualization of output
 
-After **250** epochs of training (on train data), the model loss is equal **0.1250** and the **mae** is equal to `0.1250` and the result over the test-data is also as good as the train data (`mae == 0.0` and `loss == 0.0`)
+After **250** epochs of training (on train data), the model loss and metric is equal **0.1250** and the result over the test-data is also as good as the train data (`metric and loss are almost 0.0`)
 
 As we spend 80% of the whole data to train the model, blue line which `0<x<2000` is the train and we expect the predicted values for the `test_data (2000<x)` has the same **slope** and the **y-intercept**
 
