@@ -8,9 +8,7 @@ We define a _**linear**_ expression (`y=mx+b`) and feed it with an array of `0 <
 
 ## Architecture of neural-network
 
-The input layer of the network has only one input as our linear expression has only one parameter (`x`) and in the second layer we have ten nodes which work by `activation="relu"`. Finally in the last layer, our output is obtained by a single node. Also, the `loss` and `metric` of this network are both `Mean Absolute Error (mae)`
-
-Here is the visualization of of our netowrk:
+The input layer of the network has only one input as our linear expression has only one parameter (`x`) and in the second layer we have ten nodes which work by `activation="relu"`. Finally in the last layer, our output is obtained by a single node. Also, the `loss` and `metric` of this network are both `Mean Absolute Error (mae)`. Here is the visualization of of our netowrk:
 
 ![Architecture of a neural-network for linear regression](https://user-images.githubusercontent.com/4312244/142725081-fe797288-cff1-4d81-a6cc-f97ea63bdb97.png)
 
