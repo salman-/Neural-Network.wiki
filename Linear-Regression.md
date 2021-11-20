@@ -17,6 +17,6 @@ Here is the visualization of of our netowrk:
 
 After **250** epochs of training (on train data), the model loss and metric is equal **0.1250** and the result over the test-data is also as good as the train data (`metric and loss are almost 0.0`)
 
-As we spend 80% of the whole data to train the model, blue line which `0<x<2000` is the train and we expect the predicted values for the `test_data (2000<x)` has the same **slope** and the **y-intercept**
+As we spend 80% of the whole data to train the model, the blue line which `0<x<2000` is the train result and we expect the predicted values for the `test_data (2000<x)` has the same **slope** and the **y-intercept** and the below line-chart confirms that the model can predict the `y` values accurately. 
 
 ![Linear regression result](https://user-images.githubusercontent.com/4312244/142723813-a5bb1baf-099b-4f13-847b-c696f88c3593.png)
