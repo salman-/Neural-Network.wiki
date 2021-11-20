@@ -19,4 +19,6 @@ After **250** epochs of training (on train data), the model loss and metric is e
 
 As we spend 80% of the whole data to train the model, the blue line which `0<x<2000` is the train result and we expect the predicted values for the `test_data (2000<x)` has the same **slope** and the **y-intercept** and the below line-chart confirms that the model can predict the `y` values accurately. 
 
+Note that, although we have the labels for the test_data as well (the **red** line), we are interested to **predict** the `y` values using the `model.predict(test_x)` and we expect that the red line (the true values for test_data) and the cutted green line (the predicted values) cover each other.
+
 ![Linear regression result](https://user-images.githubusercontent.com/4312244/142723813-a5bb1baf-099b-4f13-847b-c696f88c3593.png)
