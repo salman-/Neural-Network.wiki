@@ -3,6 +3,20 @@
 
 ## Dataset explanation
 
-We have defined a _**linear**_ expression (`y=mx+b`). We considered `x <= 2500` and the `y` is the "**target feature**". So, the goal of the project is to predict the `y` value based on a given `x`. The whole data is splitted into `train` and `test` with the proportion of 4 to 1.
+We have defined a _**linear**_ expression (`y=mx+b`). We considered `0 <x < 2500` and the `y` is the "**target feature**". So, the goal of the project is to predict the `y` value based on a given `x`. The whole data is splitted into `train` and `test` with the proportion of 4 to 1.
 
-## Visu
+## Architecture of neural-network
+
+The input layer of the network has only one input as our linear expression has only one parameter (`x`) and in the second layer we have ten nodes which works by `activation="relu"`. Finally in the last layer our output is obtained by a single node. Also, the `loss` and `metric` of this network are both `Mean Absolute Error (mae)`
+
+Here is the visualization of of our netowrk:
+
+![Architecture of a neural-network for linear regression](https://user-images.githubusercontent.com/4312244/142725081-fe797288-cff1-4d81-a6cc-f97ea63bdb97.png)
+
+## Output and the visualization of output
+
+After **250** epochs of training (on train data), the model loss is equal **0.1250** and the **mae** is equal to `0.1250` and the result over the test-data is also as good as the train data (`mae == 0.0` and `loss == 0.0`)
+
+As we spend 80% of the whole data to train the model, blue line which `0<x<2000` is the train and we expect the predicted values for the `test_data (2000<x)` has the same **slope** and the **y-intercept**
+
+![Linear regression result](https://user-images.githubusercontent.com/4312244/142723813-a5bb1baf-099b-4f13-847b-c696f88c3593.png)
