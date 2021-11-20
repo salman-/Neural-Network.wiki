@@ -56,20 +56,26 @@ train_x, test_x, train_y, test_y = get_train_test_datasets(all_features_except_t
 ```
 
 
-## Neural-Network architect
+## Neural-Network
 
-The architect of the neural-network obtained based on try and failure to get the best result as below:
+### Neural-Network architect
+
+The number of hiden layers of the neural-network is obtained based on lots of experiments to get the best result. As we have `11` features, on the input layer, we have 11 nodes. Also, there is a single node on the output layer as well. All the nodes in the hiden layers work by `relu` function. Also, the `loss` and the `metrics` are both calculated based on `mae` and the **optimizer** is `Adamax`
+
+### Callbacks
+
+The maximum number of epochs is 10,000 but the number of epochs are managed using the `EarlyStopping((monitor='loss', patience=100)`. So, `loss` value is constantly monitored and incase in 100 consecutive epochs, the loss is not improved, then the training phase will be stopped. 
+
+Additionally, the `ModelCheckpoint` save the trained model based on some intervals, so that the model can be loaded and used later.
 
 ```
-insurance_model = tf.keras.Sequential()
-insurance_model.add(Input(shape=(11,)))
-insurance_model.add(Dense(100, activation="relu"))
-insurance_model.add(Dense(50, activation="relu"))
-insurance_model.add(Dense(25, activation="relu"))
-insurance_model.add(Dense(12, activation="relu"))
-insurance_model.add(Dense(6, activation="relu"))
-insurance_model.add(Dense(3, activation="relu"))
-insurance_model.add(Dense(1, activation=None))
+callbacks = [tf.keras.callbacks.EarlyStopping(monitor='loss', patience=100),
+             tf.keras.callbacks.ModelCheckpoint(filepath='./insurance-predictor.h5')]
+history = insurance_model.fit(train_x, train_y, epochs=10000, callbacks=callbacks)
 ```
 
 ## Visualization of result
+
+After almost 6,100 epochs the mae on train and test data is about 1200 
+
+![MAE changes based on epochs](https://user-images.githubusercontent.com/4312244/142740618-52934719-75ae-408d-a0e7-47c730de2ad3.png)
