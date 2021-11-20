@@ -3,7 +3,7 @@
 
 ## Dataset explanation
 
-We have defined a _**linear**_ expression (`y=mx+b`). We considered `0 <x < 2500` and the `y` is the "**target feature**". So, the goal of the project is to predict the `y` value based on a given `x`. The whole data is splitted into `train` and `test` with the proportion of 4 to 1.
+We define a _**linear**_ expression (`y=mx+b`) and feed it with an array of `0 <x < 2500` and the obtained array of `y` is the "**target feature**". The goal of the project is to predict the `y` value based on a given `x`. The whole data is splitted into `train` and `test` with the proportion of `4` to `1`.
 
 ## Architecture of neural-network
 
