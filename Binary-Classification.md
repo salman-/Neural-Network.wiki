@@ -51,5 +51,8 @@ We use the `model.predict(dt.test)` to predict the labels for the test_data. Alt
 
 # Visualization of predictions
 
+We changed the labels of the whole dataset to four different labels such as `"Test-External Circle"`, `"Test-Internal Circle"`,`"Train-Internal Circle"`, and `"Train-External Circle"` and then tried to draw an scatter plot of the whole dataset. We expect that the circles from **test datasets** and with **internal** label lays over the internal circles of the **train dataset** with **internal label** and same for the external circles.
 
+
+As our accuracy=1.0 we can see that, all the predictions from the below image is correct.
 ![test data vs train data](https://user-images.githubusercontent.com/4312244/142769099-61ca2ba3-47c5-4b17-a5f4-72444bc6a4c9.png)
