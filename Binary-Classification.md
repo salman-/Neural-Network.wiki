@@ -44,3 +44,12 @@ After 100 epochs, the `accuracy=1.0` and the `BinaryCrossentropy = 0.01` for bot
 
 ![Metric and loss vs epochs](https://user-images.githubusercontent.com/4312244/142768604-130a09ac-bef7-4eb2-bd9b-52462e6ad2b0.png)
 
+
+We use the `model.predict(dt.test)` to predict the labels for the test_data. Although, the `predict()` method returns an array of `probabilities`, we can apply a theresholdto obtain the labels of each pair coordinates as below:
+
+`predicted_label = (predicted_label < 0.5)`
+
+# Visualization of predictions
+
+
+![test data vs train data](https://user-images.githubusercontent.com/4312244/142769099-61ca2ba3-47c5-4b17-a5f4-72444bc6a4c9.png)
