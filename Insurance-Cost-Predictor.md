@@ -16,7 +16,18 @@ The field on the dataset are as following:
 4. **children:** Number of children covered by health insurance
 5. **smoker:** Smoking (True, False)
 6. **region:** the beneficiary's residential area in the US, (northeast, southeast, southwest, northwest).
-7. **charges:** Individual medical costs billed by health insurance, this column is the ```target feature``` for our neural-network.
+
+### Target feature
+
+**charges:** Individual medical costs billed by health insurance, this column is the ```target feature``` for our neural-network. 
+| Parameter of Charges | Value |
+| min | 1121 |
+| Max | 63770 |
+| Standard deviation | 12105.48 |
+| mean | 13269.93 |
+
+and the histogram of the charges is as below:
+![Histogram of insurance charges](https://user-images.githubusercontent.com/4312244/142762030-6225c05a-e0e3-4388-840a-9fa14852696b.png)
 
 ### Pre-processing of dataset
 
