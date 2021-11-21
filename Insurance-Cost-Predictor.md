@@ -26,6 +26,7 @@ The field on the dataset are as following:
 | Max | 63770 |
 | Standard deviation | 12105.48 |
 | mean | 13269.93 |
+|median|9381.5|
 
 and the histogram of the charges is as below:
 
